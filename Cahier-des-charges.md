@@ -121,6 +121,12 @@ e. Les statistiques et la progression doivent être claires et motivantes.
 
 
 
+Conversation avec M. Mémorator: https://chatgpt.com/share/67112d86-8be8-800e-8a73-46588ce256a6
+
+
+
+
+
 
 
 
