@@ -1,23 +1,21 @@
-**# Cahier des charges**
-Demandes de M. Mémorator
 
-**## 1. Présentation du client**
+## 1. Présentation du client
 M. Mémorator est un particulier souhaitant développer une application de gestion de flashcards pour améliorer l'efficacité de ses révisions personnelles. M. Mémorator utilise les flashcards pour divers sujets, allant des langues étrangères à l'histoire.
 
-**## 2. Présentation du projet**
+## 2. Présentation du projet
 M. Mémorator souhaite une application qui permette de créer, organiser et réviser des flashcards avec des fonctionnalités avancées pour maximiser l'apprentissage. Il veut également intégrer des aspects de gamification pour rendre l'expérience plus engageante.
 
-**## 3. Objectif du client**
+## 3. Objectif du client
 L'objectif de M. Mémorator est de disposer d'une application complète et intuitive pour la gestion de ses flashcards, lui permettant de mieux structurer ses révisions et d'améliorer son taux de rétention des informations.
 
-**## 4. Intervenants**
+## 4. Intervenants
 Client : Jean-Révise Mémorator.
 Prestataire : EPHEC-TI, représenté par Hippolyte Amory, Rayane Ben Lhaj et Mohamed El Mazani, étudiants en 2T.
 
-**## 5. Cible / Utilisateurs**
+## 5. Cible / Utilisateurs
 Le produit est destiné à un usage personnel par M. Mémorator. Cependant, l'application pourrait éventuellement être partagée avec des amis ou d'autres utilisateurs intéressés par un outil de révision efficace.
 
-**## 6. Demandes fonctionnelles**
+## 6. Demandes fonctionnelles
 ### 6.1 Gestion des flashcards
 a. Création de flashcards :
 L'utilisateur doit pouvoir créer des flashcards avec du texte, des images et des fichiers audio.
@@ -78,7 +76,7 @@ Transitions subtiles entre les cartes et lors du déblocage de badges.
 f. Accessibilité :
 Utilisation de raccourcis clavier pour faciliter la navigation rapide entre les cartes.
 
-**## 7. Contraintes Fonctionnelles**
+## 7. Contraintes Fonctionnelles
 a. Pas d'accès à internet :
 L'application doit fonctionner entièrement hors ligne une fois installée. Aucune connexion internet ne doit être requise pour utiliser l'application.
 b. Application locale :
@@ -90,7 +88,7 @@ L'application doit être légère et ne pas ralentir l'ordinateur, même s'il n'
 
 
 
-**## 8. Contraintes Techniques**
+## 8. Contraintes Techniques
 a. Système d'exploitation :
 L'application doit être compatible avec les ordinateurs sous Windows, MacOS, et si possible, Linux.
 b. Installation :
@@ -98,11 +96,11 @@ L'installation doit être simple, via un exécutable pour Windows et un package 
 c. Mise à jour :
 Les mises à jour doivent pouvoir se faire via un fichier téléchargé manuellement, sans requête internet directe depuis l'application.
 
-**## 9. Enveloppe Budgétaire**
+## 9. Enveloppe Budgétaire
 a. Budget estimé :
 Les 2 partis se sont mis d’accord sur un budget de 3000€ HTVA, correspondant à 30 heures de travail à 100 euros par heure. Néanmoins, si le projet venait à prendre plus ou moins de temps que prévu, le budget sera adapté au nombre d’heures réellement prestées. 
 
-**## 10. Échéancier**
+## 10. Échéancier
 a. Conception et modélisation : 2 semaines. 
 b. Développement fonctionnel : 1 mois. 
 c. Tests utilisateurs et ajustements : 1 semaine. 
@@ -111,7 +109,7 @@ d. Derniers réglages et livraison finale : 1 semaine.
 
 
 
-**## 11. Minimum Viable Product**
+## 11. Minimum Viable Product
 a. L'application doit fonctionner sur ordinateur sans connexion internet. 
 b. Elle doit permettre de créer, organiser et réviser des flashcards de manière fluide. 
 c. Le système de répétition espacée doit être efficace et adapté. 
