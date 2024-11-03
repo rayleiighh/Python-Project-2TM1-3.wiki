@@ -102,8 +102,11 @@ Les 2 partis se sont mis d’accord sur un budget de 3000€ HTVA, correspondant
 
 ## 10. Échéancier
 a. Conception et modélisation : 2 semaines. 
+
 b. Développement fonctionnel : 1 mois. 
+
 c. Tests utilisateurs et ajustements : 1 semaine. 
+
 d. Derniers réglages et livraison finale : 1 semaine.
 
 
@@ -111,10 +114,15 @@ d. Derniers réglages et livraison finale : 1 semaine.
 
 ## 11. Minimum Viable Product
 a. L'application doit fonctionner sur ordinateur sans connexion internet. 
+
 b. Elle doit permettre de créer, organiser et réviser des flashcards de manière fluide. 
+
 c. Le système de répétition espacée doit être efficace et adapté. 
+
 d. L'interface doit être intuitive, amusante et personnalisable. 
+
 e. Les statistiques et la progression doivent être claires et motivantes.
+
 
 
 
