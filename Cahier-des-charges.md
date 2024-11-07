@@ -151,7 +151,7 @@ _c. Mise à jour :_
 Les mises à jour doivent pouvoir se faire via un fichier téléchargé manuellement, sans requête internet directe depuis l'application.
 
 ## 9. Enveloppe Budgétaire
-_a. Budget estimé : _
+_a. Budget estimé :_
 
 Les 2 partis se sont mis d’accord sur un budget de 3000€ HTVA, correspondant à 30 heures de travail à 100 euros par heure. Néanmoins, si le projet venait à prendre plus ou moins de temps que prévu, le budget sera adapté au nombre d’heures réellement prestées. 
 
