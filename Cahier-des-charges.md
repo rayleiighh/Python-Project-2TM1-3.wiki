@@ -17,119 +17,119 @@ Le produit est destiné à un usage personnel par M. Mémorator. Cependant, l'ap
 
 ## 6. Demandes fonctionnelles
 ### 6.1 Gestion des flashcards
-a. Création de flashcards :
+_a. Création de flashcards :_
 
 L'utilisateur doit pouvoir créer des flashcards avec du texte, des images et des fichiers audio.
 Interface intuitive pour faciliter la création de cartes.
 
-b. Organisation par sets :
+_b. Organisation par sets :_
 
 Les cartes doivent pouvoir être regroupées par thèmes, sujets ou catégories.
 Interface de gestion des sets (création, modification, suppression).
 
-c. Import/Export :
+_c. Import/Export :_
 
 L'application doit permettre l'import et l'export des cartes en formats texte, CSV et Excel.
 
 ### 6.2 Répétition espacée (SRS)
-a. Algorithme de répétition espacée :
+_a. Algorithme de répétition espacée :_
 
 L'application doit intégrer un algorithme de répétition espacée qui ajuste automatiquement la fréquence des révisions en fonction des performances de l'utilisateur.
 
-b. Suivi des performances :
+_b. Suivi des performances :_
 
 Affichage de statistiques sur le taux de rétention, les cartes maîtrisées et les erreurs fréquentes.
 
 ### 6.3 Modes de révision
 
-a. Mode standard :
+_a. Mode standard :_
 
 Révision classique avec recto/verso.
 
-b. Mode actif :
+_b. Mode actif :_
 
 L'utilisateur doit écrire ou taper la réponse pour une validation active.
 
-c. Mode chronométré :
+_c. Mode chronométré :_
 
 Révision d'un maximum de cartes dans un temps imparti.
 
 
-d. Mode "révision surprise" :
+_d. Mode "révision surprise" :_
 
 Mélanger les cartes de différents sets pour une révision variée.
 
-e. Défis quotidiens :
+_e. Défis quotidiens :_
 
 Fixer des objectifs quotidiens, comme réviser 50 cartes par jour.
 
 ### 6.4 Gamification
-a. Badges et récompenses :
+_a. Badges et récompenses :_
 
 Déblocage de badges ou de récompenses en fonction des performances.
 
-b. Progression visible :
+_b. Progression visible :_
 
 Affichage d'une barre de progression pour chaque set de flashcards.
 
 ### 6.5 Statistiques d'apprentissage
-a. Suivi des sessions :
+_a. Suivi des sessions :_
 
 Temps passé, nombre de cartes révisées, pourcentage de bonnes réponses.
 
-b. Graphiques :
+_b. Graphiques :_
 
 Visualisation graphique des performances au fil du temps.
 
-c. Analyse des erreurs :
+_c. Analyse des erreurs :_
 
 Mise en évidence des cartes souvent oubliées pour des révisions plus efficaces.
 
 ### 6.6 Notifications et rappels
-a. Rappels quotidiens :
+_a. Rappels quotidiens :_
 
 Notifications pour rappeler à l'utilisateur de réviser ses cartes.
 
-b. Alerte de révision optimale :
+_b. Alerte de révision optimale :_
 
 Suggestions de révisions basées sur le SRS et les cartes oubliées.
 
 ### 6.7 Interface utilisateur (UI)
-a. Interface simple et ludique :
+_a. Interface simple et ludique :_
 
 Éléments interactifs comme des badges, des icônes amusantes, et une barre de progression visible.
 
 
-b. Thèmes personnalisables :
+_b. Thèmes personnalisables :_
 
 Choix entre plusieurs thèmes pour rendre l’interface plus engageante.
 
-c. Affichage clair des flashcards :
+_c. Affichage clair des flashcards :_
 
 Vue simple des flashcards avec options d’affichage par tableau, liste ou aperçu en pleine carte.
 
-d. Statistiques visibles :
+_d. Statistiques visibles :_
 
 Tableau de bord clair pour visualiser les progrès.
 
-e. Animations douces :
+_e. Animations douces :_
 
 Transitions subtiles entre les cartes et lors du déblocage de badges.
 
-f. Accessibilité :
+_f. Accessibilité :_
 
 Utilisation de raccourcis clavier pour faciliter la navigation rapide entre les cartes.
 
 ## 7. Contraintes Fonctionnelles
-a. Pas d'accès à internet :
+_a. Pas d'accès à internet :_
 
 L'application doit fonctionner entièrement hors ligne une fois installée. Aucune connexion internet ne doit être requise pour utiliser l'application.
 
-b. Application locale :
+_b. Application locale :_
 
 Toutes les données (cartes, statistiques) doivent être stockées localement sur l'ordinateur de l'utilisateur.
 
-c. Conformité avec les performances de l'ordinateur :
+_c. Conformité avec les performances de l'ordinateur :_
 
 L'application doit être légère et ne pas ralentir l'ordinateur, même s'il n'est pas très puissant. Elle doit fonctionner sur des machines moyennement performantes.
 
@@ -138,46 +138,56 @@ L'application doit être légère et ne pas ralentir l'ordinateur, même s'il n'
 
 
 ## 8. Contraintes Techniques
-a. Système d'exploitation :
+_a. Système d'exploitation :_
 
 L'application doit être compatible avec les ordinateurs sous Windows, MacOS, et si possible, Linux.
 
-b. Installation :
+_b. Installation :_
 
 L'installation doit être simple, via un exécutable pour Windows et un package pour MacOS/Linux. Aucune installation complexe ne doit être nécessaire.
 
-c. Mise à jour :
+_c. Mise à jour :_
 
 Les mises à jour doivent pouvoir se faire via un fichier téléchargé manuellement, sans requête internet directe depuis l'application.
 
 ## 9. Enveloppe Budgétaire
-a. Budget estimé : 
+_a. Budget estimé : _
 
 Les 2 partis se sont mis d’accord sur un budget de 3000€ HTVA, correspondant à 30 heures de travail à 100 euros par heure. Néanmoins, si le projet venait à prendre plus ou moins de temps que prévu, le budget sera adapté au nombre d’heures réellement prestées. 
 
 ## 10. Échéancier
-a. Conception et modélisation : 2 semaines. 
+_a. Conception et modélisation :_ 2 semaines. 
 
-b. Développement fonctionnel : 1 mois. 
+_b. Développement fonctionnel :_ 1 mois. 
 
-c. Tests utilisateurs et ajustements : 1 semaine. 
+_c. Tests utilisateurs et ajustements :_ 1 semaine. 
 
-d. Derniers réglages et livraison finale : 1 semaine.
+_d. Derniers réglages et livraison finale :_ 1 semaine.
 
 
 
 
 ## 11. Minimum Viable Product (MVP)
 
-a. Fonctionnement hors ligne : L'application doit pouvoir s'installer et fonctionner sur un ordinateur sans nécessiter de connexion internet.
+_a. Fonctionnement hors ligne : _
 
-b. Création et gestion de flashcards : L'utilisateur doit pouvoir créer des flashcards avec du texte, les organiser en sets (thèmes ou catégories) et naviguer facilement dans ces sets. Aucune fonctionnalité avancée d’import/export n’est requise à ce stade.
+L'application doit pouvoir s'installer et fonctionner sur un ordinateur sans nécessiter de connexion internet.
 
-c. Répétition espacée : Un algorithme de répétition espacée simple, ajusté en fonction des performances de l’utilisateur, doit être implémenté pour améliorer la mémorisation. Les cartes doivent réapparaître en fonction de l'évaluation des connaissances de l'utilisateur.
+_b. Création et gestion de flashcards : _
 
-d. Interface intuitive : L’interface doit être simple, fluide et agréable à utiliser, avec des éléments de base pour la navigation entre les sets de flashcards. Elle doit inclure une option de personnalisation minimale (choix d’un thème clair ou sombre).
+L'utilisateur doit pouvoir créer des flashcards avec du texte, les organiser en sets (thèmes ou catégories) et naviguer facilement dans ces sets. Aucune fonctionnalité avancée d’import/export n’est requise à ce stade.
 
-e. Suivi de progression : L’application doit permettre à l’utilisateur de voir ses progrès au fil du temps via des statistiques de base (par exemple, nombre de cartes maîtrisées, pourcentage de bonnes réponses). Ces statistiques doivent être présentées de manière motivante pour inciter l'utilisateur à poursuivre sa révision.
+_c. Répétition espacée : _
+
+Un algorithme de répétition espacée simple, ajusté en fonction des performances de l’utilisateur, doit être implémenté pour améliorer la mémorisation. Les cartes doivent réapparaître en fonction de l'évaluation des connaissances de l'utilisateur.
+
+_d. Interface intuitive : _
+
+L’interface doit être simple, fluide et agréable à utiliser, avec des éléments de base pour la navigation entre les sets de flashcards. Elle doit inclure une option de personnalisation minimale (choix d’un thème clair ou sombre).
+
+_e. Suivi de progression : _
+
+L’application doit permettre à l’utilisateur de voir ses progrès au fil du temps via des statistiques de base (par exemple, nombre de cartes maîtrisées, pourcentage de bonnes réponses). Ces statistiques doivent être présentées de manière motivante pour inciter l'utilisateur à poursuivre sa révision.
 
 
 
