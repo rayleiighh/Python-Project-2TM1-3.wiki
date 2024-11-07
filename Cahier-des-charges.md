@@ -169,23 +169,23 @@ _d. Derniers réglages et livraison finale :_ 1 semaine.
 
 ## 11. Minimum Viable Product (MVP)
 
-_a. Fonctionnement hors ligne : _
+_a. Fonctionnement hors ligne :_
 
 L'application doit pouvoir s'installer et fonctionner sur un ordinateur sans nécessiter de connexion internet.
 
-_b. Création et gestion de flashcards : _
+_b. Création et gestion de flashcards :_
 
 L'utilisateur doit pouvoir créer des flashcards avec du texte, les organiser en sets (thèmes ou catégories) et naviguer facilement dans ces sets. Aucune fonctionnalité avancée d’import/export n’est requise à ce stade.
 
-_c. Répétition espacée : _
+_c. Répétition espacée :_
 
 Un algorithme de répétition espacée simple, ajusté en fonction des performances de l’utilisateur, doit être implémenté pour améliorer la mémorisation. Les cartes doivent réapparaître en fonction de l'évaluation des connaissances de l'utilisateur.
 
-_d. Interface intuitive : _
+_d. Interface intuitive :_ 
 
 L’interface doit être simple, fluide et agréable à utiliser, avec des éléments de base pour la navigation entre les sets de flashcards. Elle doit inclure une option de personnalisation minimale (choix d’un thème clair ou sombre).
 
-_e. Suivi de progression : _
+_e. Suivi de progression :_ 
 
 L’application doit permettre à l’utilisateur de voir ses progrès au fil du temps via des statistiques de base (par exemple, nombre de cartes maîtrisées, pourcentage de bonnes réponses). Ces statistiques doivent être présentées de manière motivante pour inciter l'utilisateur à poursuivre sa révision.
 
