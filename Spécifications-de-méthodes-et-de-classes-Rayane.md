@@ -1,4 +1,4 @@
-`
+```
 class Flashcard:
     def afficher_question(self) -> str:
         """
@@ -17,9 +17,8 @@ class Flashcard:
         - ValueError : Si la réponse est vide ou None.
         """
         pass
-`
 
-`
+
 class SetDeFlashcards:
     def ajouter_flashcard(self, flashcard) -> None:
         """
@@ -59,8 +58,7 @@ class SetDeFlashcards:
         """
         pass
 
-`
-`
+
 class SessionDeRevision:
     def demarrer_session(self) -> None:
         """
@@ -91,5 +89,4 @@ class SessionDeRevision:
         - RuntimeError : Si la session n'est pas encore terminée.
         """
         pass
-
-`
+```
