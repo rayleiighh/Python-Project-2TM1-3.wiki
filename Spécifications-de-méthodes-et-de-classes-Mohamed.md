@@ -13,8 +13,7 @@ Voici les spécifications de méthodes non triviales dont je m'occupe pour cette
 * _Signature_ : def se_connecter(self) -> bool.
 * _Description_ : Authentifie l'utilisateur avec les informations fournies.
 * _Return_ : True si la connexion est réussie, False sinon.
-* _Exceptions_ : **ValueError**: Si les informations d'identification sont manquantes. 
-                 **ConnectionError**: Si une erreur de connexion au serveur survient.
+* _Exceptions_ : **ValueError**: Si les informations d'identification sont manquantes et **ConnectionError**: Si une erreur de connexion au serveur survient.
 
 **Méthode : se_deconnecter**
 
@@ -28,7 +27,7 @@ Voici les spécifications de méthodes non triviales dont je m'occupe pour cette
 * _Signature_ : def mettre_a_jour_profil(self) -> bool.
 * _Description_ : Met à jour les informations du profil de l'utilisateur.
 * _Return_ : True si la mise à jour a réussi, False sinon.
-* _Exceptions_ : **ValueError**: Si les informations fournies ne sont pas valides. **PermissionError**: Si l'utilisateur n'a pas les droits pour effectuer la mise à jour.
+* _Exceptions_ : **ValueError**: Si les informations fournies ne sont pas valides et **PermissionError**: Si l'utilisateur n'a pas les droits pour effectuer la mise à jour.
 
 ## Classe Notification
 
@@ -37,14 +36,14 @@ Voici les spécifications de méthodes non triviales dont je m'occupe pour cette
 * _Signature_ : def envoyer(self) -> bool.
 * _Description_ : Envoie une notification à l'utilisateur.
 * _Return_ : True si la notification a été envoyée avec succès, False sinon.
-* _Exceptions_ : **ValueError**: Si le destinataire ou le contenu de la notification est invalide. **NotificationError**: Si une erreur survient lors de l'envoi de la notification.
+* _Exceptions_ : **ValueError**: Si le destinataire ou le contenu de la notification est invalide et **NotificationError**: Si une erreur survient lors de l'envoi de la notification.
 
 **Méthode : planifier**
 
 * _Signature_ : def planifier(self) -> bool.
 * _Description_ : Planifie une notification pour être envoyée ultérieurement.
 * _Return_ : True si la notification a été planifiée avec succès, False sinon.
-* _Exceptions_ : **ValueError**: Si la date d'envoi est dans le passé ou si les informations sont invalides. **NotificationError**: Si une erreur survient lors de la planification de la notification.
+* _Exceptions_ : **ValueError**: Si la date d'envoi est dans le passé ou si les informations sont invalides et **NotificationError**: Si une erreur survient lors de la planification de la notification.
 
 ## Classe Recompense
 
@@ -60,7 +59,7 @@ Voici les spécifications de méthodes non triviales dont je m'occupe pour cette
 * _Signature_ : def debloquer(self) -> bool.
 * _Description_ : Débloque la récompense pour l'utilisateur si les conditions sont remplies.
 * _Return_ : True si la récompense a été débloquée avec succès, False sinon.
-* _Exceptions_ : **PermissionError**: Si les conditions de déblocage ne sont pas remplies. **DatabaseError**: Si une erreur survient lors de la mise à jour en base de données.
+* _Exceptions_ : **PermissionError**: Si les conditions de déblocage ne sont pas remplies et **DatabaseError**: Si une erreur survient lors de la mise à jour en base de données.
 
 
 # Voici le lien vers le code python contenant les spécifications : 
