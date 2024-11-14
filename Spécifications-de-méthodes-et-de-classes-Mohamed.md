@@ -14,7 +14,7 @@ Voici les spécifications de méthodes non triviales dont je m'occupe pour cette
 * _Description_ : Authentifie l'utilisateur avec les informations fournies.
 * _Return_ : True si la connexion est réussie, False sinon.
 * _Exceptions_ : **ValueError**: Si les informations d'identification sont manquantes. 
-**ConnectionError**: Si une erreur de connexion au serveur survient.
+                 **ConnectionError**: Si une erreur de connexion au serveur survient.
 
 **Méthode : se_deconnecter**
 
