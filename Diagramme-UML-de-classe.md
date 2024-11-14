@@ -30,7 +30,7 @@ Cette classe gère les notifications de rappel pour encourager l’utilisateur �
 Les relations sont définies de façon à bien représenter les interactions entre les classes :
 
 **Utilisateur** possède plusieurs **SetDeFlashcards**, reçoit des **Notifications**, et accumule des **Récompenses**.
-**SetDeFlashcards** contient plusieurs **Flashcards**.[Diagramme UML 2TM1-3](file:///D:/Diagramme%20UML%202TM1-3.pdf)
+**SetDeFlashcards** contient plusieurs **Flashcards**.
 **SessionDeRévision** utilise un **SetDeFlashcards** et est liée à un **Utilisateur**.
 **Statistiques** agrège les données de performance pour chaque **Utilisateur** et est gérée par **StatistiquesManager**.
 **StatistiquesManager** interagit avec **Statistiques** pour permettre la gestion des données dans la base de données pour chaque **Utilisateur**.
