@@ -1,4 +1,5 @@
-`class Flashcard:
+`
+class Flashcard:
     def afficher_question(self) -> str:
         """
         Retourne la question de la flashcard.
@@ -88,4 +89,6 @@ class SessionDeRevision:
         - RuntimeError : Si la session n'est pas encore terminée.
         """
         pass
+
+
 `
