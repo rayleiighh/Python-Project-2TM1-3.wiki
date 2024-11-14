@@ -2,7 +2,7 @@ Nom : Ben Lhaj Rayane
 Projet : Gestion de Flashcards
 
 # Spécifications de Méthodes
-Voici les cinq spécifications de méthodes non triviales dont je m'occupe pour cette évaluation. Elles viennent des classes SetDeFlashcards, Flashcard, et SessionDeRevision.
+Voici les cinq spécifications de méthodes non triviales dont je m'occupe pour cette évaluation. Elles viennent des classes **SetDeFlashcards**, **Flashcard**, et **SessionDeRevision**.
 
 ## Classe Flashcard
 
