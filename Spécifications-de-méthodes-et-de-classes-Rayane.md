@@ -8,55 +8,58 @@ Voici les cinq spécifications de méthodes non triviales dont je m'occupe pour 
 
 **Méthode : afficher_question**
 
-_Signature_ : def afficher_question(self) -> str
+_Signature_ : def afficher_question(self) -> str.
 _Description_ : Retourne la question de la flashcard.
-_Exceptions_ :
+_Exceptions_ :.
 _ValueError_ : Si la question est vide ou None.
 
 **Méthode : afficher_reponse**
 
-_Signature_ : def afficher_reponse(self) -> str
+_Signature_ : def afficher_reponse(self) -> str.
 _Description_ : Retourne la réponse de la flashcard.
-_Exceptions_ :
+_Exceptions_ :.
 _ValueError_ : Si la réponse est vide ou None.
 
 ## Classe SetDeFlashcards
 
 **Méthode : ajouter_flashcard**
 
-_Signature_ : def ajouter_flashcard(self, flashcard: Flashcard) -> None
+_Signature_ : def ajouter_flashcard(self, flashcard: Flashcard) -> None. 
 _Description_ : Ajoute une flashcard au set de flashcards en vérifiant qu’il n’y a pas de doublons.
-_Exceptions_ :
+_Exceptions_ :.
 _ValueError_ : Si une flashcard avec la même question existe déjà dans le set.
 
 **Méthode : supprimer_flashcard**
 
-_Signature_ : def supprimer_flashcard(self, flashcard_id: int) -> None
+_Signature_ : def supprimer_flashcard(self, flashcard_id: int) -> None.
 _Description_ : Supprime une flashcard du set en fonction de son identifiant.
-_Exceptions_ :
+_Exceptions_ :.
 _LookupError_ : Si aucune flashcard avec l'identifiant fourni n'est trouvée.
 
 ## Classe SessionDeRevision
 
 **Méthode : demarrer_session**
 
-_Signature_ : def demarrer_session(self) -> None
+_Signature_ : def demarrer_session(self) -> None.
 _Description_ : Démarre une session de révision en initialisant les paramètres nécessaires.
-_Exceptions_ :
+_Exceptions_ :.
 _RuntimeError_ : Si une session est déjà en cours.
 
 **Méthode : terminer_session**
 
-_Signature_ : def terminer_session(self) -> None
+_Signature_ : def terminer_session(self) -> None.
 _Description_ : Termine la session de révision en enregistrant les résultats.
-_Exceptions_ :
+_Exceptions_ :.
 _RuntimeError_: Si aucune session n'a été démarrée.
 
 **Méthode : afficher_statistiques**
 
 _Signature_: def afficher_statistiques(self) -> dict
+
 _Description_ : Retourne un dictionnaire contenant les statistiques de la session (cartes révisées, bonnes réponses, pourcentage de réussite, durée).
+
 _Exceptions_ :
+
 _RuntimeError_ : Si la session n'est pas encore terminée.
 
 
