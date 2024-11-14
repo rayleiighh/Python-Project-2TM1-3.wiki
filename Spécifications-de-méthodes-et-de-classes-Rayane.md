@@ -2,7 +2,7 @@ Nom : Ben Lhaj Rayane
 Projet : Gestion de Flashcards
 
 # Spécifications de Méthodes
-Voici les cinq spécifications de méthodes non triviales sélectionnées pour cette évaluation. Elles sont issues des classes SetDeFlashcards, Flashcard, et SessionDeRevision, conformément aux fonctionnalités décrites dans le cahier des charges.
+Voici les cinq spécifications de méthodes non triviales dont je m'occupe pour cette évaluation. Elles viennent des classes SetDeFlashcards, Flashcard, et SessionDeRevision.
 
 ## Classe Flashcard
 
@@ -61,4 +61,6 @@ _RuntimeError_ : Si la session n'est pas encore terminée.
 
 
 
+# Voici le lien vers le code python contenant les spécifications : 
 
+**Lien** : 
