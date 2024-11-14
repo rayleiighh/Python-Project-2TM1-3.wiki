@@ -1,92 +1,56 @@
-```
-class Flashcard:
-    def afficher_question(self) -> str:
-        """
-        Retourne la question de la flashcard.
-        
-        Exceptions :
-        - ValueError : Si la question est vide ou None.
-        """
-        pass
+Nom : Ben Lhaj Rayane
+Projet : Gestion de Flashcards
 
-    def afficher_reponse(self) -> str:
-        """
-        Retourne la réponse de la flashcard.
-        
-        Exceptions :
-        - ValueError : Si la réponse est vide ou None.
-        """
-        pass
+# 1. Spécifications de Méthodes
+Voici les cinq spécifications de méthodes non triviales sélectionnées pour cette évaluation. Elles sont issues des classes SetDeFlashcards, Flashcard, et SessionDeRevision, conformément aux fonctionnalités décrites dans le cahier des charges.
 
+## Classe Flashcard
 
-class SetDeFlashcards:
-    def ajouter_flashcard(self, flashcard) -> None:
-        """
-        Ajoute une flashcard au set de flashcards.
-        
-        Paramètres :
-        - flashcard : Flashcard, la flashcard à ajouter.
-        
-        Exceptions :
-        - ValueError : Si une flashcard avec la même question existe déjà dans le set.
-        """
-        pass
+Méthode : afficher_question
 
-    def supprimer_flashcard(self, flashcard_id: int) -> None:
-        """
-        Supprime une flashcard du set en fonction de son identifiant.
-        
-        Paramètres :
-        - flashcard_id : int, l'identifiant de la flashcard à supprimer.
-        
-        Exceptions :
-        - LookupError : Si aucune flashcard avec l'identifiant fourni n'est trouvée.
-        """
-        pass
+Signature : def afficher_question(self) -> str
+Description : Retourne la question de la flashcard.
+Exceptions :
+ValueError : Si la question est vide ou None.
+Méthode : afficher_reponse
 
-    def modifier_flashcard(self, flashcard_id: int, nouvelle_question: str, nouvelle_reponse: str) -> None:
-        """
-        Modifie la question et la réponse d'une flashcard existante.
-        
-        Paramètres :
-        - flashcard_id : int, l'identifiant de la flashcard à modifier.
-        - nouvelle_question : str, la nouvelle question.
-        - nouvelle_reponse : str, la nouvelle réponse.
-        
-        Exceptions :
-        - LookupError : Si aucune flashcard avec l'identifiant fourni n'est trouvée.
-        """
-        pass
+Signature : def afficher_reponse(self) -> str
+Description : Retourne la réponse de la flashcard.
+Exceptions :
+ValueError : Si la réponse est vide ou None.
 
+## Classe SetDeFlashcards
 
-class SessionDeRevision:
-    def demarrer_session(self) -> None:
-        """
-        Démarre une session de révision en initialisant les paramètres nécessaires.
-        
-        Exceptions :
-        - RuntimeError : Si une session est déjà en cours.
-        """
-        pass
+Méthode : ajouter_flashcard
 
-    def terminer_session(self) -> None:
-        """
-        Termine la session de révision en enregistrant les résultats.
-        
-        Exceptions :
-        - RuntimeError : Si aucune session n'a été démarrée.
-        """
-        pass
+Signature : def ajouter_flashcard(self, flashcard: Flashcard) -> None
+Description : Ajoute une flashcard au set de flashcards en vérifiant qu’il n’y a pas de doublons.
+Exceptions :
+ValueError : Si une flashcard avec la même question existe déjà dans le set.
+Méthode : supprimer_flashcard
 
-    def afficher_statistiques(self) -> dict:
-        """
-        Retourne un dictionnaire contenant les statistiques de la session.
-        
-        Retour :
-        - dict : Dictionnaire avec le nombre de cartes révisées, le nombre de bonnes réponses, le pourcentage de réussite et la durée.
-        
-        Exceptions :
-        - RuntimeError : Si la session n'est pas encore terminée.
-        """
-        pass
-```
+Signature : def supprimer_flashcard(self, flashcard_id: int) -> None
+Description : Supprime une flashcard du set en fonction de son identifiant.
+Exceptions :
+LookupError : Si aucune flashcard avec l'identifiant fourni n'est trouvée.
+
+## Classe SessionDeRevision
+
+Méthode : demarrer_session
+
+Signature : def demarrer_session(self) -> None
+Description : Démarre une session de révision en initialisant les paramètres nécessaires.
+Exceptions :
+RuntimeError : Si une session est déjà en cours.
+Méthode : terminer_session
+
+Signature : def terminer_session(self) -> None
+Description : Termine la session de révision en enregistrant les résultats.
+Exceptions :
+RuntimeError : Si aucune session n'a été démarrée.
+Méthode : afficher_statistiques
+
+Signature : def afficher_statistiques(self) -> dict
+Description : Retourne un dictionnaire contenant les statistiques de la session (cartes révisées, bonnes réponses, pourcentage de réussite, durée).
+Exceptions :
+RuntimeError : Si la session n'est pas encore terminée.
