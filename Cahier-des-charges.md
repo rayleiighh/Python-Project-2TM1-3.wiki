@@ -16,109 +16,42 @@ Prestataire : EPHEC-TI, représenté par Hippolyte Amory, Rayane Ben Lhaj et Moh
 Le produit est destiné à un usage personnel par M. Mémorator. Cependant, l'application pourrait éventuellement être partagée avec des amis ou d'autres utilisateurs intéressés par un outil de révision efficace.
 
 ## 6. Demandes fonctionnelles
-### 6.1 Gestion des flashcards
-_a. Création de flashcards :_
+## 6.1 Gestion des flashcards
+- **Création de flashcards** : Permettre la création de flashcards avec texte, images et audio via une interface intuitive.
+- **Organisation par sets** : Implémenter un système pour regrouper les cartes par thèmes, avec options de gestion.
+- **Import/Export** : Ajouter l'import/export des cartes en formats texte, CSV et Excel.
 
-L'utilisateur doit pouvoir créer des flashcards avec du texte, des images et des fichiers audio.
-Interface intuitive pour faciliter la création de cartes.
+## 6.2 Répétition espacée (SRS)
+- **Algorithme SRS** : Intégrer un algorithme ajustant automatiquement la fréquence des révisions selon les performances.
+- **Suivi des performances** : Fournir des statistiques claires sur la rétention, les cartes maîtrisées et les erreurs fréquentes.
 
-_b. Organisation par sets :_
+## 6.3 Modes de révision
+- **Mode standard** : Révision classique avec affichage recto/verso.
+- **Mode actif** : Validation active par saisie de la réponse.
+- **Mode chronométré** : Révision rapide avec limite de temps.
+- **Mode "révision surprise"** : Mélange des cartes de plusieurs sets.
+- **Défis quotidiens** : Fixer et suivre des objectifs de révision personnalisés.
 
-Les cartes doivent pouvoir être regroupées par thèmes, sujets ou catégories.
-Interface de gestion des sets (création, modification, suppression).
+## 6.4 Gamification
+- **Badges et récompenses** : Débloquer des badges en fonction des performances.
+- **Progression visible** : Afficher une barre de progression pour chaque set.
 
-_c. Import/Export :_
+## 6.5 Statistiques d’apprentissage
+- **Suivi des sessions** : Historique des sessions avec temps, nombre de cartes et pourcentage de réussite.
+- **Graphiques** : Visualisation des performances dans le temps.
+- **Analyse des erreurs** : Identifier les cartes oubliées pour des révisions ciblées.
 
-L'application doit permettre l'import et l'export des cartes en formats texte, CSV et Excel.
+## 6.6 Notifications et rappels
+- **Rappels quotidiens** : Notifications pour réviser régulièrement.
+- **Alerte de révision optimale** : Suggestions basées sur le SRS et les erreurs.
 
-### 6.2 Répétition espacée (SRS)
-_a. Algorithme de répétition espacée :_
-
-L'application doit intégrer un algorithme de répétition espacée qui ajuste automatiquement la fréquence des révisions en fonction des performances de l'utilisateur.
-
-_b. Suivi des performances :_
-
-Affichage de statistiques sur le taux de rétention, les cartes maîtrisées et les erreurs fréquentes.
-
-### 6.3 Modes de révision
-
-_a. Mode standard :_
-
-Révision classique avec recto/verso.
-
-_b. Mode actif :_
-
-L'utilisateur doit écrire ou taper la réponse pour une validation active.
-
-_c. Mode chronométré :_
-
-Révision d'un maximum de cartes dans un temps imparti.
-
-
-_d. Mode "révision surprise" :_
-
-Mélanger les cartes de différents sets pour une révision variée.
-
-_e. Défis quotidiens :_
-
-Fixer des objectifs quotidiens, comme réviser 50 cartes par jour.
-
-### 6.4 Gamification
-_a. Badges et récompenses :_
-
-Déblocage de badges ou de récompenses en fonction des performances.
-
-_b. Progression visible :_
-
-Affichage d'une barre de progression pour chaque set de flashcards.
-
-### 6.5 Statistiques d'apprentissage
-_a. Suivi des sessions :_
-
-Temps passé, nombre de cartes révisées, pourcentage de bonnes réponses.
-
-_b. Graphiques :_
-
-Visualisation graphique des performances au fil du temps.
-
-_c. Analyse des erreurs :_
-
-Mise en évidence des cartes souvent oubliées pour des révisions plus efficaces.
-
-### 6.6 Notifications et rappels
-_a. Rappels quotidiens :_
-
-Notifications pour rappeler à l'utilisateur de réviser ses cartes.
-
-_b. Alerte de révision optimale :_
-
-Suggestions de révisions basées sur le SRS et les cartes oubliées.
-
-### 6.7 Interface utilisateur (UI)
-_a. Interface simple et ludique :_
-
-Éléments interactifs comme des badges, des icônes amusantes, et une barre de progression visible.
-
-
-_b. Thèmes personnalisables :_
-
-Choix entre plusieurs thèmes pour rendre l’interface plus engageante.
-
-_c. Affichage clair des flashcards :_
-
-Vue simple des flashcards avec options d’affichage par tableau, liste ou aperçu en pleine carte.
-
-_d. Statistiques visibles :_
-
-Tableau de bord clair pour visualiser les progrès.
-
-_e. Animations douces :_
-
-Transitions subtiles entre les cartes et lors du déblocage de badges.
-
-_f. Accessibilité :_
-
-Utilisation de raccourcis clavier pour faciliter la navigation rapide entre les cartes.
+## 6.7 Interface utilisateur (UI)
+- **Interface simple et ludique** : Ajouter des éléments interactifs et engageants.
+- **Thèmes personnalisables** : Proposer plusieurs styles d’interface.
+- **Affichage clair des flashcards** : Offrir plusieurs vues (tableau, liste, pleine carte).
+- **Statistiques visibles** : Tableau de bord clair et accessible.
+- **Animations douces** : Transitions subtiles et fluides.
+- **Accessibilité** : Navigation rapide via raccourcis clavier.
 
 ## 7. Contraintes Fonctionnelles
 _a. Pas d'accès à internet :_
