@@ -8,7 +8,7 @@ L'application de flashcards est un outil interactif développé en Python permet
 
 ## 2. Lien vers le commit MVP
 Le commit correspondant à cette version du projet est disponible ici :  
-[Commit MVP](URL_DU_COMMIT) *(Remplacez "URL_DU_COMMIT" par l'URL réelle du commit)*
+[Commit MVP](https://github.com/rayleiighh/Python-Project-2TM1-3/blob/main/mvp%20test.py)
 
 ## 3. Instructions pour exécuter le MVP
 
