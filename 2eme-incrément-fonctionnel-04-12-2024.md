@@ -1,0 +1,1 @@
+compétences visée PY2.1-2.6 : Ajout décorateur, générateur et fonction lambda 
