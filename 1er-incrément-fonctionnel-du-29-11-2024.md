@@ -92,6 +92,7 @@ self.flashcard_menu.add_command(
 - **Gestion des utilisateurs** : Hippolyte.
 - **Révision et statistiques** : Rayane.
 - **Interface graphique** : Mohamed.
+
 Une rétrospective a permis d'identifier des axes d'amélioration pour les prochaines itérations, comme l'intégration de branches Git plus spécifiques.
 
 - **PROJET-3** : Utilisation de Git pour le versionnement du code :
