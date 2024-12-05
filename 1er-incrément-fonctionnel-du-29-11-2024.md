@@ -101,7 +101,7 @@ Une rétrospective a permis d'identifier des axes d'amélioration pour les proch
   - Workflow collaboratif sur un repository commun.
 
 ### **DEV2-IMPLEM : Réaliser une application OO sur base d’une spécification détaillée**
-- **APP-OO-1** : Respect des spécifications UML (multi-utilisateur, gestion des sets et flashcards).
+- **IMPLEM-OO-1** : Respect des spécifications UML (multi-utilisateur, gestion des sets et flashcards).
   - `utilisateur_actif` :Liaison des actions aux utilisateurs spécifiques.
   - `dernier_revision` : Gestion des dates de révision pour les notifications.
 Exemple : 
@@ -112,7 +112,7 @@ self.db_manager.connection.execute("""
     WHERE id = ?;
 """, (set_id,))
 ```
-- **APP-OO-2** : Gestion des exceptions (erreurs SQL, vérifications des entrées utilisateur).
+- **IMPLEM-EXCEPTION-2** : Gestion des exceptions (erreurs SQL, vérifications des entrées utilisateur).
   - **Vérification des entrées utilisateur** (ex. `email`, `mot_de_passe`).
   - **Gestion des erreurs SQL** dans le fichier `db_manager.py`.
 Exemple : 
