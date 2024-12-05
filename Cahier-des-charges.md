@@ -19,7 +19,6 @@ Le produit est destiné à un usage personnel par M. Mémorator. Cependant, l'ap
 ## 6.1. Gestion des flashcards
 - **Création de flashcards** : Permettre la création de flashcards avec texte, images et audio via une interface intuitive.
 - **Organisation par sets** : Implémenter un système pour regrouper les cartes par thèmes, avec options de gestion.
-- **Import/Export** : Ajouter l'import/export des cartes en formats texte, CSV et Excel.
 
 ## 6.2. Répétition espacée (SRS)
 - **Algorithme SRS** : Intégrer un algorithme ajustant automatiquement la fréquence des révisions selon les performances.
@@ -29,8 +28,6 @@ Le produit est destiné à un usage personnel par M. Mémorator. Cependant, l'ap
 - **Mode standard** : Révision classique avec affichage recto/verso.
 - **Mode actif** : Validation active par saisie de la réponse.
 - **Mode chronométré** : Révision rapide avec limite de temps.
-- **Mode "révision surprise"** : Mélange des cartes de plusieurs sets.
-- **Défis quotidiens** : Fixer et suivre des objectifs de révision personnalisés.
 
 ## 6.4. Gamification
 - **Badges et récompenses** : Débloquer des badges en fonction des performances.
@@ -51,7 +48,6 @@ Le produit est destiné à un usage personnel par M. Mémorator. Cependant, l'ap
 - **Affichage clair des flashcards** : Offrir plusieurs vues (tableau, liste, pleine carte).
 - **Statistiques visibles** : Tableau de bord clair et accessible.
 - **Animations douces** : Transitions subtiles et fluides.
-- **Accessibilité** : Navigation rapide via raccourcis clavier.
 
 # 7. Contraintes Fonctionnelles
 
