@@ -57,17 +57,23 @@ Gestion des sessions de révision des flashcards :
 - `repondre_a_flashcard()` : Permet à l'utilisateur de répondre à une question et enregistre le résultat.
 - `terminer_session()` : Termine la session et affiche les statistiques.
 
-### Exemple de code :
-```python
-def afficher_statistiques(self) -> dict:
-    if self.en_cours:
-        raise RuntimeError("La session est toujours en cours.")
-    duree = self.fin - self.debut if self.fin and self.debut else 0
-    total_questions = self.bonnes_reponses + self.mauvaises_reponses
-    taux_reussite = (self.bonnes_reponses / total_questions * 100) if total_questions > 0 else 0
-    return {
-        "cartes_revisees": total_questions,
-        "bonnes_reponses": self.bonnes_reponses,
-        "pourcentage_reussite": taux_reussite,
-        "duree_session": duree
-    }
+- **Exemple de code :**
+  ```python
+  def afficher_statistiques(self) -> dict:
+      if self.en_cours:
+          raise RuntimeError("La session est toujours en cours.")
+      duree = self.fin - self.debut if self.fin and self.debut else 0
+      total_questions = self.bonnes_reponses + self.mauvaises_reponses
+      taux_reussite = (self.bonnes_reponses / total_questions * 100) if total_questions > 0 else 0
+      return {
+          "cartes_revisees": total_questions,
+          "bonnes_reponses": self.bonnes_reponses,
+          "pourcentage_reussite": taux_reussite,
+          "duree_session": duree
+      }
+
+## Objectifs du Projet Refondu
+
+- **Respect strict des spécifications UML.**
+- **Simplification et robustesse** : Assurer un code clair et maintenable, sans dépendances inutiles.
+- **Validation des compétences techniques** : L'accent est mis sur la modularité, la persistance des données, et la gestion des exceptions.
