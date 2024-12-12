@@ -20,7 +20,7 @@ Notre groupe a décidé de repartir à zéro sur ce projet Flashcards pour les r
 
 ## Contributions de Rayane
 
-En tant que membre actif du groupe, j'ai contribué aux fonctionnalités suivantes, en implémentant les classes associées :
+J'ai contribué aux fonctionnalités suivantes, en implémentant les classes associées :
 
 ### 1. **Classe Flashcard**
 Gestion des cartes individuelles :
@@ -72,6 +72,110 @@ Gestion des sessions de révision des flashcards :
           "duree_session": duree
       }
 ## Contributions de Mohamed Mokhtar El Mazani
+
+J'ai contribué aux fonctionnalités suivantes en implémentant les classes associées :
+
+### 1. Classe Utilisateur
+Gestion des utilisateurs, y compris l'authentification et la gestion du profil :
+
+#### Méthodes implémentées :
+- **se_connecter(email: str, mot_de_passe: str) -> bool**  
+  Authentifie l'utilisateur en vérifiant ses informations d'identification.
+  
+  Exemple de code :
+  ```python
+  def se_connecter(self, email, mot_de_passe):
+      if email == self.email and mot_de_passe == self.mot_de_passe:
+          self.session_active = True
+          return True
+      return False
+  ```
+
+- **se_deconnecter() -> bool**  
+  Met fin à la session utilisateur active.
+
+  Exemple de code :
+  ```python
+  def se_deconnecter(self):
+      if self.session_active:
+          self.session_active = False
+          print("Déconnexion réussie.")
+          return True
+      print("Aucune session active.")
+      return False
+  ```
+
+- **mettre_a_jour_profil() -> bool**  
+  Permet à l'utilisateur de modifier son profil avec vérification des nouvelles informations.
+
+  Exemple de code :
+  ```python
+  def mettre_a_jour_profil(self):
+      if not self.session_active:
+          print("Vous devez être connecté pour mettre à jour votre profil.")
+          return False
+      nouveau_email = input("Entrez un nouvel email : ")
+      if not re.match(r"^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$", nouveau_email):
+          print("Email invalide. Modification annulée.")
+          return False
+      self.email = nouveau_email
+      print("Profil mis à jour avec succès.")
+      return True
+  ```
+
+### 2. Classe Recompense
+Gestion des récompenses et des critères de déblocage :
+
+#### Méthodes implémentées :
+- **verifier_condition(historique: list) -> bool**  
+  Analyse si l'utilisateur répond aux critères de déblocage.
+
+  Exemple de code :
+  ```python
+  def verifier_condition(self, historique):
+      return self.condition_deblocage in historique
+  ```
+
+- **debloquer(historique: list) -> bool**  
+  Attribue une récompense si les critères sont remplis.
+
+  Exemple de code :
+  ```python
+  def debloquer(self, historique):
+      if self.verifier_condition(historique):
+          self.debloquee = True
+          return True
+      raise PermissionError("Critères non remplis pour débloquer la récompense")
+  ```
+
+### 3. Classe Notification
+Gestion des notifications et de leur planification :
+
+#### Méthodes implémentées :
+- **envoyer() -> bool**  
+  Envoie une notification à l'utilisateur.
+
+  Exemple de code :
+  ```python
+  def envoyer(self):
+      if not self.contenu:
+          raise ValueError("Le contenu de la notification est vide")
+      print(f"Notification envoyée à {self.utilisateur.nom}: {self.contenu}")
+      return True
+  ```
+
+- **planifier(date: datetime) -> bool**  
+  Définit un horaire pour l'envoi d'une notification.
+
+  Exemple de code :
+  ```python
+  def planifier(self, date):
+      if not isinstance(date, datetime.datetime) or date < datetime.datetime.now():
+          raise ValueError("Date invalide pour la planification")
+      print(f"Notification planifiée pour le {date.strftime('%Y-%m-%d %H:%M:%S')}")
+      return True
+  ```
+
 
 # Acquis d'Apprentissage Validés et Restants
 
@@ -154,6 +258,5 @@ Voici les compétences validées sur base des classes de Rayane, Mohamed et Amor
 
 
 
-## Contributions de Mohamed Mokhtar El Mazani
 
 
