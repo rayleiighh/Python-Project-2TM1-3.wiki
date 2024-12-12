@@ -71,6 +71,80 @@ Gestion des sessions de révision des flashcards :
           "pourcentage_reussite": taux_reussite,
           "duree_session": duree
       }
+## Contributions de Mohamed Mokhtar El Mazani
+
+# Acquis d'Apprentissage Validés et Restants
+
+## 1. Acquis Validés avec Exemples de Code
+Voici les compétences validées sur base des classes de Rayane, Mohamed et Amory:
+
+### **DEV2-PY1 – Écrire un programme en Python en suivant les bonnes pratiques de programmation**
+
+#### **PY1.2-OO : Utilisation des principes Orienté-Objet**
+
+- **Encapsulation et structuration :**
+  - Chaque classe (Flashcard, SetDeFlashcards, SessionDeRevision, Notification, Utilisateur, Recompense) est bien définie avec des responsabilités claires.
+  - Exemple :
+    ```python
+    class Flashcard:
+        def __init__(self, question, reponse):
+            self.question = question
+            self.reponse = reponse
+    ```
+- **Héritage ou relations entre classes :**
+  - Bien que l'héritage ne soit pas utilisé directement, les relations entre classes (ex : Notification et Utilisateur) montrent une modélisation efficace.
+
+#### **PY1.3-clean-code : Respect des bonnes pratiques de programmation**
+
+- **Lisibilité et robustesse :**
+  - Les exceptions et erreurs sont bien gérées avec des `try-except`.
+  - Exemple (classe Notification) :
+    ```python
+    def envoyer(self):
+        if not self.contenu:
+            raise ValueError("Le contenu de la notification est vide")
+    ```
+- **Utilisation des conventions PEP8 :**
+  - Respect de l'indentation, des noms explicites pour les variables et méthodes.
+
+#### **PY1.6-shell : Programme Python interactif en ligne de commande**
+
+- Les classes actuelles peuvent être intégrées dans un programme interactif via des entrées utilisateur, comme montré dans la méthode `mettre_a_jour_profil` de la classe `Utilisateur`.
+
+---
+
+### **DEV2-IMPLEM – Réaliser une application OO sur base d’une spécification détaillée**
+
+#### **IMPLEM.1-OO : Respect des spécifications UML**
+
+- Les classes implémentées (Utilisateur, Notification, Recompense, Flashcard, etc.) respectent les entités et relations du diagramme UML.
+- Exemple (classe Utilisateur) :
+  ```python
+  class Utilisateur:
+      def __init__(self, nom, email, mot_de_passe):
+          self.nom = nom
+          self.email = email
+          self.mot_de_passe = mot_de_passe
+### **IMPLEM.2-excep : Gestion des exceptions**
+
+- Les erreurs utilisateur ou de validation sont gérées proprement.
+- Exemple (classe Recompense) :
+  ```python
+  def debloquer(self, historique=None):
+      if self.verifier_condition(historique):
+          self.debloquee = True
+      else:
+          raise PermissionError("Critères non remplis pour débloquer la récompense")
+### **DEV2-PROJET – Comprendre et participer à l’organisation d’un projet informatique**
+
+#### **PROJ2-team : Travail d’équipe**
+- Chaque membre a des classes spécifiques assignées :
+  - **Rayane :** Flashcard, SetDeFlashcards, SessionDeRevision.
+  - **Mohamed :** Notification, Utilisateur, Recompense.
+  - **Amory :** 
+
+#### **PROJ3-git : Utilisation d’un gestionnaire de code source**
+- Utilisation de **Git** et **GitHub** pour le versionnement et la gestion collaborative du code.
 
 ## Objectifs du Projet Refondu
 
