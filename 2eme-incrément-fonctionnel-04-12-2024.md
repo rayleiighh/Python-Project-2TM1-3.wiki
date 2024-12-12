@@ -180,7 +180,7 @@ Gestion des notifications et de leur planification :
 # Acquis d'Apprentissage Validés et Restants
 
 ## 1. Acquis Validés avec Exemples de Code
-Voici les compétences validées sur base des classes de Rayane, Mohamed et Amory:
+Voici les compétences validées sur base des classes de Rayane, Mohamed et Hippolyte:
 
 ### **DEV2-PY1 – Écrire un programme en Python en suivant les bonnes pratiques de programmation**
 
@@ -245,7 +245,7 @@ Voici les compétences validées sur base des classes de Rayane, Mohamed et Amor
 - Chaque membre a des classes spécifiques assignées :
   - **Rayane :** Flashcard, SetDeFlashcards, SessionDeRevision.
   - **Mohamed :** Notification, Utilisateur, Recompense.
-  - **Amory :** 
+  - **Hippolyte :** Statistiques et Statistiques manager.
 
 #### **PROJ3-git : Utilisation d’un gestionnaire de code source**
 - Utilisation de **Git** et **GitHub** pour le versionnement et la gestion collaborative du code.
