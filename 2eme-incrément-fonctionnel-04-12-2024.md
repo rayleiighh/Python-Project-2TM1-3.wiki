@@ -77,3 +77,9 @@ Gestion des sessions de révision des flashcards :
 - **Respect strict des spécifications UML.**
 - **Simplification et robustesse** : Assurer un code clair et maintenable, sans dépendances inutiles.
 - **Validation des compétences techniques** : L'accent est mis sur la modularité, la persistance des données, et la gestion des exceptions.
+
+
+
+## Contributions de Mohamed Mokhtar El Mazani
+
+
