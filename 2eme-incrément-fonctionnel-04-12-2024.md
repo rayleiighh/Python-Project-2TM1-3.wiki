@@ -175,7 +175,59 @@ Gestion des notifications et de leur planification :
       print(f"Notification planifiée pour le {date.strftime('%Y-%m-%d %H:%M:%S')}")
       return True
   ```
+## Contributions de Hippolyte
 
+J'ai contribué aux fonctionnalités suivantes, en implémentant les classes associées :
+
+### 1. **Classe Statistiques**
+Gestion des statistiques utilisateur, avec calculs et visualisation :
+- **Méthodes implémentées** :
+  - `calculer_taux_retention()` : Calcule le taux de rétention basé sur les bonnes réponses et les cartes révisées.
+  - `afficher_graphique()` : Génère une représentation graphique des statistiques de révision.
+  
+- **Exemple de code :**
+  ```python
+  def calculer_taux_retention(self) -> float:
+      if self.cartes_revisees == 0:
+          raise ZeroDivisionError("Le nombre total de cartes révisées est zéro.")
+      return (self.bonnes_reponses / self.cartes_revisees) * 100
+``````python
+  def afficher_graphique(self) -> None:
+    if self.cartes_revisees == 0:
+        raise ValueError("Pas de données disponibles pour afficher le graphique.")
+    bonnes_reponses_ratio = self.bonnes_reponses / self.cartes_revisees
+    mauvaises_reponses_ratio = 1 - bonnes_reponses_ratio
+
+    graphique = [
+        f"Bonnes Réponses: {'#' * int(bonnes_reponses_ratio * 50)} {self.bonnes_reponses} ({bonnes_reponses_ratio:.1%})",
+        f"Mauvaises Réponses: {'#' * int(mauvaises_reponses_ratio * 50)} {self.cartes_revisees - self.bonnes_reponses} ({mauvaises_reponses_ratio:.1%})"
+    ]
+
+    print("\n".join(graphique))
+``````
+### 2. **Classe StatistiquesManager**
+Gestion et manipulation des statistiques des utilisateurs via une base de données simulée :
+
+- **Méthodes implémentées** :
+  - `get_statistiques()` : Récupère les statistiques d'un utilisateur spécifique.
+  - `update_statistiques()` : Met à jour les statistiques pour un utilisateur.
+  - `reset_statistiques()` : Réinitialise les statistiques d'un utilisateur spécifique.
+
+- **Exemple de code** :
+  ```python
+  def get_statistiques(self, utilisateur_id: int) -> Statistiques:
+      if utilisateur_id not in self._db:
+          raise ValueError(f"L'utilisateur avec l'ID {utilisateur_id} n'existe pas.")
+      return self._db[utilisateur_id]
+`````python
+def reset_statistiques(self, utilisateur_id: int) -> None:
+    if utilisateur_id not in self._db:
+        raise ValueError(f"L'utilisateur avec l'ID {utilisateur_id} n'existe pas.")
+    try:
+        self._db[utilisateur_id] = Statistiques(utilisateur_id, 0, 0)
+    except Exception as e:
+        raise DatabaseError("Erreur lors de la réinitialisation des données dans la base de données.") from e
+`````
 
 # Acquis d'Apprentissage Validés et Restants
 
