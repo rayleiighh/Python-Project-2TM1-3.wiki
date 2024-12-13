@@ -54,8 +54,8 @@ Les méthodes non couvertes dans `utilisateur.py` concernent principalement la m
 
 ---
 
-## Vidéo de démonstration (Facultatif)
-Incluez une vidéo de démo montrant :
+## Vidéo de démonstration 
+La [vidéo]() inclus une démo montrant :
 - L'exécution des tests unitaires.
 - Le calcul de la couverture de code.
 - Une analyse rapide des résultats de couverture dans le rapport HTML interactif.
