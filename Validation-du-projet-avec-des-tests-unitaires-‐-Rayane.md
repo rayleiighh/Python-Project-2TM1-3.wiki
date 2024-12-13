@@ -1,15 +1,15 @@
-# Évaluation du Projet : Flashcards
+# Validation du Projet : Flashcards
 
 ## 1. Lien vers les classes implémentées
 ### Classe `Flashcard`
-[flashcard.py](https://github.com/rayleiighh/Python-Project-2TM1-3/blob/main/src/flashcard.py)
+[`flashcard.py`](https://github.com/rayleiighh/Python-Project-2TM1-3/blob/main/src/flashcard.py)
 
 **Description** : Contient les méthodes suivantes :
 - `afficher_question` : Retourne la question de la flashcard.
 - `afficher_reponse` : Retourne la réponse de la flashcard.
 
 ### Classe `set_de_flashcard`
-[set_de_flashcard.py](https://github.com/rayleiighh/Python-Project-2TM1-3/blob/main/src/set_de_flashcard.py)
+[`set_de_flashcard.py`](https://github.com/rayleiighh/Python-Project-2TM1-3/blob/main/src/set_de_flashcard.py)
 
 **Description** : Contient les méthodes suivantes :
 - `ajouter_flashcard` : Ajoute une flashcard au set.
@@ -46,10 +46,10 @@
 ## 3. Lien vers les classes de tests unitaires
 
 ### Tests de la classe `Flashcard`
-[test_flashcard.py](https://github.com/rayleiighh/Python-Project-2TM1-3/blob/main/src/test_flashcard.py)
+[`test_flashcard.py`](https://github.com/rayleiighh/Python-Project-2TM1-3/blob/main/src/test_flashcard.py)
 
 ### Tests de la classe `SetDeFlashcards`
-[test_set_de_flashcard.py](https://github.com/rayleiighh/Python-Project-2TM1-3/blob/main/src/test_set_de_flashcards.py)
+[`test_set_de_flashcard.py`](https://github.com/rayleiighh/Python-Project-2TM1-3/blob/main/src/test_set_de_flashcards.py)
 
 ---
 
@@ -74,16 +74,32 @@ Oui, les tests ont permis d'identifier :
 
 ---
 
-### Code Coverage des tests
-- **Couverture** : **100 %**
-- Toutes les branches et conditions ont été couvertes.
+## 5. Rapport de couverture de code
+
+### Résumé de la couverture
+- **Couverture globale des tests** : 96%
+- Toutes les branches principales des méthodes ont été couvertes par les tests unitaires.
+
+### Détails de la couverture
+
+| File | statements | missing | excluded | coverage |
+| --- | --- | --- | --- | --- |
+| flashcard.py | 15 | 1 | 0 | 93% |
+| set_de_flashcard.py | 23 | 1 | 0 | 96% |
+| test_flashcard.py | 31 | 1 | 0 | 97% |
+| test_set_de_flashcards.py | 38 | 1 | 0 | 97% |
+| Total | 107 | 4 | 0 | 96% |
+
+### Analyse
+Les tests couvrent efficacement :
+1. **Cas normaux** : Vérification du comportement attendu des méthodes.
+2. **Cas limites** : Gestion des entrées invalides ou exceptions.
+3. **Cas d'erreurs** : Validation des levées d'exceptions prévues.
+
 
 ---
 
-## 5. Vidéo
+## 6. Vidéo
+Lien vers la vidéo expliquant les test unitaires
 
-Ajoute ici le lien vers une vidéo montrant :
-1. L'exécution des tests dans PyCharm ou avec `pytest`.
-2. Le rapport de couverture de code.
-
-[Lien vers la vidéo](URL_VERS_LA_VIDEO)
+[`Vidéo`](URL_VERS_LA_VIDEO)
