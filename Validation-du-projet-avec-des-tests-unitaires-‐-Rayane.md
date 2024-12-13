@@ -100,4 +100,4 @@ Les tests couvrent efficacement :
 ---
 
 ## 6. Vidéo
-Lien vers la vidéo expliquant les test unitaires [`Vidéo`](https://youtu.be/mTvdz1a2rvM)
+Lien vers la vidéo expliquant les test unitaires [`Vidéo`](https://github.com/rayleiighh/Python-Project-2TM1-3/blob/main/Video%20validation%20Rayane.mkv)
