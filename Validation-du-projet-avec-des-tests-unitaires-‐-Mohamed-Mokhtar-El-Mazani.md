@@ -3,11 +3,12 @@
 
 ## Liens
 
-- **Classe `Utilisateur`** : [Lien vers la classe Utilisateur](utilisateur.py)
-- **Classe `Recompense`** : [Lien vers la classe Recompense](recompense.py)
-- **Classe `Notification`** : [Lien vers la classe Notification](notification.py)
-- **Classes de tests unitaires** : [Lien vers les tests unitaires](MOMOOOO--test-unitaire-de-mes-méthodes.py)
-
+- **Classe `Utilisateur`** : [Lien vers la classe Utilisateur](https://github.com/rayleiighh/Python-Project-2TM1-3/blob/main/src/utilisateur.py)
+- **Classe `Recompense`** : [Lien vers la classe Recompense](https://github.com/rayleiighh/Python-Project-2TM1-3/blob/main/src/recompense.py)
+- **Classe `Notification`** : [Lien vers la classe Notification](https://github.com/rayleiighh/Python-Project-2TM1-3/blob/main/src/notification.py)
+- **Classes de tests unitaires** : [test-utlisateur](https://github.com/rayleiighh/Python-Project-2TM1-3/blob/main/src/test_utilisateur.py)
+[test-recompense](https://github.com/rayleiighh/Python-Project-2TM1-3/blob/main/src/test_recompense.py)
+[test-notification](https://github.com/rayleiighh/Python-Project-2TM1-3/blob/main/src/test_notification.py)
 ---
 
 ## Tableau des valeurs de tests identifiées
@@ -50,14 +51,6 @@
   - `utilisateur.py` : 58%
 
 Les méthodes non couvertes dans `utilisateur.py` concernent principalement la méthode `mettre_a_jour_profil`, qui pourrait bénéficier de tests supplémentaires pour couvrir tous les scénarios possibles (e.g., modifications partielles ou invalides).
-
----
-
-## Suggestions d'Amélioration
-
-1. Ajouter des tests unitaires pour la méthode `mettre_a_jour_profil` dans `utilisateur.py`.
-2. Incorporer des cas limites et erreurs pour augmenter la couverture à au moins 90% sur tous les fichiers.
-3. Automatiser l'exécution des tests et le calcul de la couverture avec un pipeline CI/CD.
 
 ---
 
