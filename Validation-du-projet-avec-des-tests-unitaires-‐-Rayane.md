@@ -100,6 +100,4 @@ Les tests couvrent efficacement :
 ---
 
 ## 6. Vidéo
-Lien vers la vidéo expliquant les test unitaires
-
-[`Vidéo`](URL_VERS_LA_VIDEO)
+Lien vers la vidéo expliquant les test unitaires [`Vidéo`](https://youtu.be/mTvdz1a2rvM)
